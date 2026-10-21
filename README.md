@@ -22,6 +22,48 @@ Para quem quer crescer produzindo vídeos com IA, sem dor de cabeça jurídica.
 | **Colaboração** | Um vídeo seu com outras pessoas | Você vira o personagem; os convidados continuam como são | Cada rosto precisa ser seu ou de alguém que aceitou o convite |
 | **Recriar trend** | Um vídeo de referência | O seu personagem fazendo o mesmo movimento, no cenário escolhido | Nada do vídeo original aparece no resultado |
 
+
+## Telas
+> Telas reais da plataforma, rodando com os simuladores e **dados fictícios**. Os personagens aparecem como ilustrações de demonstração; no produto, são retratos hiper-realistas gerados por IA.
+
+### Novo vídeo
+Escolha o modo, envie o vídeo e o personagem. Antes de qualquer cobrança, a plataforma mostra quantos créditos o vídeo vai usar.
+
+![Novo vídeo: os três modos, o vídeo e a escolha do personagem](telas/01-novo-video.webp)
+
+### Personagens
+Cada personagem nasce com 4 imagens de referência (corpo inteiro, frente, perfil e três quartos) a partir da mesma imagem principal: o rosto não muda entre os ângulos.
+
+![Personagens com as quatro imagens de referência](telas/02-personagens.webp)
+
+### Fila
+Cada vídeo mostra em que etapa está. Em "Com problema", um vídeo bloqueado pela proteção de consentimento: apareceu alguém que não autorizou, a plataforma explica o motivo, **nada foi cobrado** e dá para pedir revisão humana.
+
+![Fila com um vídeo aguardando confirmação, um gerando e um bloqueado pela proteção](telas/03-fila.webp)
+
+### Etapas de um vídeo
+Do recebimento ao vídeo pronto, com o histórico de cada etapa.
+
+![Etapas de um vídeo pronto, com o histórico](telas/04-etapas-do-video.webp)
+
+### Créditos
+Pacotes comprados por Pix e o extrato completo. Créditos não expiram e voltam sozinhos quando algo falha ou é bloqueado.
+
+![Pacotes de créditos e extrato](telas/06-creditos.webp)
+
+### Conta e colaboradores
+O rosto verificado do criador e os convites de colaboração, com quem já autorizou e quem ainda não aceitou.
+
+![Conta com o rosto verificado e os colaboradores](telas/07-conta.webp)
+
+### O que o convidado vê
+O convidado abre o link sem precisar de conta, lê o termo, tira a selfie e autoriza. Pode revogar a qualquer momento pelo mesmo link.
+
+![Página do convite para colaborar, com o termo e a selfie](telas/08-convite-colaborador.webp)
+
+### No celular
+<img src="telas/09-celular-novo-video.webp" alt="Novo vídeo no celular" width="260">
+
 ## Como os direitos ficam protegidos
 **Consentimento em primeiro lugar.**
 - Para usar o próprio rosto, o criador faz uma verificação facial. Pela LGPD, a plataforma guarda só o identificador da biometria, nunca a foto.
@@ -60,9 +102,3 @@ Node.js · TypeScript · Fastify · PostgreSQL · AWS · Pix (Mercado Pago) · f
 
 ## Meu papel
 Idealizei, arquitetei e desenvolvi o produto do zero.
-
-## Telas
-<!-- Coloque os prints na pasta prints/ e descomente. -->
-<!-- ![Criação do personagem](prints/personagem.png) -->
-<!-- ![Os três modos de vídeo](prints/modos.png) -->
-<!-- ![Convite de colaboração](prints/convite.png) -->
