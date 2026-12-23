@@ -22,7 +22,6 @@ Para quem quer crescer produzindo vídeos com IA, sem dor de cabeça jurídica.
 | **Colaboração** | Um vídeo seu com outras pessoas | Você vira o personagem; os convidados continuam como são | Cada rosto precisa ser seu ou de alguém que aceitou o convite |
 | **Recriar trend** | Um vídeo de referência | O seu personagem fazendo o mesmo movimento, no cenário escolhido | Nada do vídeo original aparece no resultado |
 
-
 ## Telas
 > Telas reais da plataforma, rodando com os simuladores e **dados fictícios**. Os personagens aparecem como ilustrações de demonstração; no produto, são retratos hiper-realistas gerados por IA.
 
@@ -102,3 +101,9 @@ Node.js · TypeScript · Fastify · PostgreSQL · AWS · Pix (Mercado Pago) · f
 
 ## Meu papel
 Idealizei, arquitetei e desenvolvi o produto do zero.
+
+---
+
+[Portfólio](https://guilhermetrent.com.br) · [LinkedIn](https://www.linkedin.com/in/guilhermetrent/) · [Outros projetos](https://github.com/guilherme-trent)
+
+<sub>© 2026 Guilherme Trent. Textos, telas e design não podem ser reutilizados sem autorização.</sub>
